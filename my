@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NodeSpecter</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0a0f18;
+        color: #e6e6e6;
+        text-align: center;
+    }
+    header {
+        padding: 60px 20px;
+    }
+    img.logo {
+        width: 260px;
+        margin-bottom: 25px;
+    }
+    h1 {
+        font-size: 42px;
+        margin-bottom: 10px;
+        color: #53a7ff;
+    }
+    p {
+        font-size: 18px;
+        max-width: 600px;
+        margin: 0 auto 30px auto;
+        opacity: 0.85;
+    }
+    .links a {
+        display: inline-block;
+        margin: 10px;
+        padding: 12px 20px;
+        color: #0a0f18;
+        background: #53a7ff;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.2s;
+    }
+    .links a:hover {
+        background: #2d7bd6;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <img class="logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABAAAAAKsCAYAAAByE88sAAAAAXNSR0IArs4c6QA...G5VvkFGzvNv48PDiDfg3pBDuhfXMldVighwcNBIo413/ff/TlVVFQ/dVTNVdT33" alt="NodeSpecter Logo" />
+
+    <h1>NodeSpecter</h1>
+    <p>
+        Exploring blockchain, nodes, dark data flow & crypto automation.  
+        Analytics • Validators • Infra • Airdrops • Tools
+    </p>
+
+    <div class="links">
+        <a href="https://x.com/Kriptogroup" target="_blank">Twitter</a>
+        <a href="https://t.me/ns_in_dark" target="_blank">Telegram</a>
+        <a href="https://github.com/IvandubR" target="_blank">GitHub</a>
+    </div>
+</header>
+
+</body>
+</html>
